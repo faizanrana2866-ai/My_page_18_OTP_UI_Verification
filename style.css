@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.otp-card {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.icon {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #222;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.otp-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.otp-inputs input {
+    width: 48px;
+    height: 55px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.otp-inputs input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102,126,234,0.3);
+}
+
+.verify-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.verify-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(102,126,234,0.3);
+}
+
+.resend {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #777;
+}
+
+.resend a {
+    color: #667eea;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.resend a:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #aaa;
+}
+
+@media (max-width: 400px) {
+    .otp-card {
+        padding: 30px 15px;
+    }
+
+    .otp-inputs {
+        gap: 6px;
+    }
+
+    .otp-inputs input {
+        width: 42px;
+        height: 48px;
+    }
+}
